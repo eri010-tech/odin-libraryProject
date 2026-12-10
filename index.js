@@ -12,9 +12,9 @@ function Book(title, author, pageNum, readBook){
     this.readBook = "unsure"; 
    }
 
-   this.info() = function(){
+    this.info = function(){
     return `${this.title} by ${this.author}, ${this.pageNum} pages, ${this.readBook}`; 
-   }
+   };
 }
 
 const theHobbit = new Book ("Hobbit", "J.R.R Tolkien", 295, "no"); 

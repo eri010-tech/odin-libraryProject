@@ -28,6 +28,7 @@ function addBookToLibrary(title, author, pageNum, readBook){
 }
          // for debugging the above function 
 console.log(addBookToLibrary("Hobbit 2", "J.R.R Tolkien", 400, "yes")); 
+console.log(addBookToLibrary("test 2", "testing", 467, "no")); 
 
          // debugging array 
 console.log(myLibrary); 

@@ -24,7 +24,10 @@ myLibrary.push(theHobbit);
 
 function addBookToLibrary(title, author, pageNum, readBook){
   const addBook = new Book (title, author, pageNum, readBook); 
-  myLibrary.push(addBook); 
+  myLibrary.push(addBook);
+
+  let uniqueBookId = crypto.randomUUID();  
+  console.log(uniqueBookId); 
 }
          // for debugging the above function 
 console.log(addBookToLibrary("Hobbit 2", "J.R.R Tolkien", 400, "yes")); 
@@ -32,3 +35,5 @@ console.log(addBookToLibrary("test 2", "testing", 467, "no"));
 
          // debugging array 
 console.log(myLibrary); 
+
+

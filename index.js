@@ -13,14 +13,14 @@ function Book(title, author, pageNum, readBook){
     this.readBook = "unsure"; 
    }
    // don't know if this function is necessary for project
-    this.info = function(){
-    return `${this.title} by ${this.author}, ${this.pageNum} pages, ${this.readBook}`; 
-   };
+    //this.info = function(){
+    //return `${this.title} by ${this.author}, ${this.pageNum} pages, ${this.readBook}`; 
+  // };
 }
 
          // for debugging the Book constructor 
-const theHobbit = new Book ("Hobbit", "J.R.R Tolkien", 295, "no"); 
-myLibrary.push(theHobbit); 
+//const theHobbit = new Book ("Hobbit", "J.R.R Tolkien", 295, "no"); 
+//myLibrary.push(theHobbit); 
 
 function addBookToLibrary(title, author, pageNum, readBook){
   const addBook = new Book (title, author, pageNum, readBook); 
@@ -30,8 +30,13 @@ function addBookToLibrary(title, author, pageNum, readBook){
   console.log(uniqueBookId); 
 }
          // for debugging the above function 
-console.log(addBookToLibrary("Hobbit 2", "J.R.R Tolkien", 400, "yes")); 
-console.log(addBookToLibrary("test 2", "testing", 467, "no")); 
+console.log(addBookToLibrary("(console.log->check)Hobbit 2", "J.R.R Tolkien", 400, "yes")); 
+console.log(addBookToLibrary("(console.log->check)test 2", "testing", 467, "no")); 
+
+// manually adding these myLibraryArray to help with styling 
+addBookToLibrary("Love Hypothesis", "Alli Hazelwood", 400, "yes"); 
+addBookToLibrary("People We Meet On Vaction", "Emily Henry", 397, "yes"); 
+addBookToLibrary("Sex Camel (second edition)", "Muggs Forgarty", 15, "no"); 
 
          // debugging array 
 console.log(myLibrary); 

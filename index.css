@@ -1,3 +1,40 @@
+* {
+  margin: 0; 
+  padding: 0; 
+}
+
 body{
   background-color: #FFF4B7;
+}
+
+.container-one{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid red; 
+}
+
+.library-styling{
+  display: flex;
+  justify-content: center;
+  border: 2px solid brown; 
+  padding-top: 90px;
+  font-size: 3rem;
+}
+
+
+
+.container-two{
+  display: flex;
+  justify-content: center;
+  border: 2px solid purple;
+}
+
+.container-three{
+  border: 2px solid green; 
+  margin-left: 160px;
+}
+
+button{
+  margin-right: 50px;
 }

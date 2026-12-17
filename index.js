@@ -41,10 +41,9 @@ addBookToLibrary("Sex Camel (second edition)", "Muggs Forgarty", 15, "no");
          // debugging array 
 //console.log(myLibrary); 
 
-const newline = "\n"; 
+//const newline = "\n"; 
 
-// using 'for...of' to loop through myLibrary Array
-for(const element of myLibrary){
-  console.log(element); 
-  newline; 
-}
+const displayBook = document.getElementById("display-books"); 
+
+
+
